@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "board": "ESP32_GENERIC_C6",
-  "version": 12,
-  "size": 1941120,
-  "sha256": "d88ea85d16da92b054360bc7d972fbf6081d354277c6b5644ef8e5e348464d6b",
-  "url": "https://raw.githubusercontent.com/platinum3x/NPBota/ad53389ea6f0ca1d6c8ec548945eaeaf9ddb0df2/C6_OTA_v12.app-.bin"
+  "version": 13,
+  "size": 1945232,
+  "sha256": "38f21e0e770276c21a75c4cf8adaa82bc45ef31d5b237c2e59817e84e813ee35",
+  "url": "https://raw.githubusercontent.com/platinum3x/NPBota/f75310abdf6366d61358526bcd439da31ed6ea04/C6_OTA_v13.app-.bin"
 }
